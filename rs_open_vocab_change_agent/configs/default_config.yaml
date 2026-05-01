@@ -1,0 +1,26 @@
+change_detection:
+  diff_method: "lab"
+  threshold_mode: "otsu"
+  min_area: 80
+  morph_kernel_size: 5
+  morph_iterations: 2
+
+semantic_reasoning:
+  area_ratio_small: 0.01
+  area_ratio_medium: 0.05
+  high_confidence_threshold: 0.65
+  candidate_labels:
+    - "building expansion"
+    - "new road construction"
+    - "vegetation decrease"
+    - "vegetation increase"
+    - "water body expansion"
+    - "water body shrinkage"
+    - "bare land increase"
+    - "possible disaster damage"
+    - "urban renewal or reconstruction"
+    - "farmland change"
+
+output:
+  save_visualization: true
+  language: "zh"
